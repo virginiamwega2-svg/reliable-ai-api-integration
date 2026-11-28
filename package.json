@@ -1,0 +1,23 @@
+{
+  "name": "reliable-ai-api-integration",
+  "version": "1.0.0",
+  "description": "A practical guide to reliable AI API integrations using TypeScript and Zod.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test"
+  },
+  "keywords": [
+    "ai",
+    "api",
+    "typescript",
+    "zod",
+    "developer-experience",
+    "reliability"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}
